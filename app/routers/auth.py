@@ -1,7 +1,7 @@
-from fastapi import APIRouter, HTTPException, Depends
+from fastapi import APIRouter, HTTPException
 from pydantic import BaseModel, EmailStr
 from app.services.jwt import create_access_token, verify_token
-from app.services.password import hash_password, verify_password
+from app.services.password import verify_password
 
 router = APIRouter()
 
